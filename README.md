@@ -63,3 +63,32 @@ class InuthieTharinma:
 <p align="center">
   <img src="./activity-graph.svg" width="100%" alt="Inuthie's Contribution Activity" />
 </p>
+
+## `> contribution_snake`
+
+<p align="center">
+  <img src="./lavender-snake.svg" width="100%" alt="Lavender Contribution Snake" />
+</p>
+
+## `> featured_projects`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💎 AURUM</h3>
+      <p>A digital jewellery vault application designed to manage jewellery ownership, digital passports and security.</p>
+      <p><b>My Role:</b> Customer Mobile App Developer</p>
+      <p><b>Technologies:</b> Flutter · Dart · FastAPI · Supabase</p>
+      <img src="https://img.shields.io/badge/Group_Project-7E22CE?style=flat-square" />
+      <img src="https://img.shields.io/badge/In_Development-7645D9?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌦️ Slabora</h3>
+      <p>A weather-based decision-support application that identifies suitable time windows for concrete pouring.</p>
+      <p><b>My Role:</b> Risk & Interface Lead</p>
+      <p><b>Focus:</b> Risk Assessment · UI/UX · Failure Handling</p>
+      <img src="https://img.shields.io/badge/Group_Project-7E22CE?style=flat-square" />
+      <img src="https://img.shields.io/badge/ModelX_2.0-7645D9?style=flat-square" />
+    </td>
+  </tr>
+</table>
