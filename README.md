@@ -92,3 +92,9 @@ class InuthieTharinma:
     </td>
   </tr>
 </table>
+
+<br>
+
+<p align="center">
+  <img src="./lavender-footer.svg" width="100%" alt="Learn. Build. Improve." />
+</p>
