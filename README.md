@@ -58,3 +58,8 @@ class InuthieTharinma:
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Inuthi&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E6EDF3" />
 </p>
 
+## `> activity_graph`
+
+<p align="center">
+  <img src="./activity-graph.svg" width="100%" alt="Inuthie's Contribution Activity" />
+</p>
