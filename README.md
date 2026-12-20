@@ -1,4 +1,6 @@
-# Hi, I'm Inuthie Tharinma 👋
+<p align="center">
+  <img src="./cyber-lavender-motion.svg" width="100%" alt="Inuthie Tharinma - Software Engineering Undergraduate" />
+</p>
 
 🎓 Software Engineering Undergraduate at IIT  
 🏛️ University of Westminster, UK  
