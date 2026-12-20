@@ -2,18 +2,51 @@
   <img src="./cyber-lavender-motion.svg" width="100%" alt="Inuthie Tharinma - Software Engineering Undergraduate" />
 </p>
 
-🎓 Software Engineering Undergraduate at IIT  
-🏛️ University of Westminster, UK  
-📍 Sri Lanka  
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=C084FC&center=true&vCenter=true&width=650&lines=Software+Engineering+Undergraduate;Web+%26+Mobile+Development;Java+%7C+Spring+Boot+%7C+Flutter;Learning%2C+Building+%26+Growing" />
+</p>
 
-## About Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/inuthi-tharinma">
+    <img src="https://img.shields.io/badge/LinkedIn-7E22CE?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:inuthitharinmads@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-BE256B?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Inuthi&style=for-the-badge&color=7645D9&label=PROFILE+VIEWS" />
+</p>
 
-- 💻 Interested in web and mobile application development
-- 🌱 Currently learning Flutter and Spring Boot
-- 🚀 Currently working on Project AURUM
-- 🎨 Interested in UI/UX design
-- 🎯 Preparing for a Software Engineering internship
+<br>
 
-## Technologies
+## `> whoami`
 
-Java • Python • HTML • CSS • Spring Boot • Flutter • Git • Figma
+```python
+class InuthieTharinma:
+    def __init__(self):
+        self.role = "Software Engineering Undergraduate"
+        self.location = "Sri Lanka 🇱🇰"
+        self.education = "IIT | University of Westminster, UK"
+        self.languages = ["Java", "Python", "Dart"]
+        self.interests = ["Web Development", "Mobile Development", "UI/UX"]
+        self.currently_learning = ["Spring Boot", "Flutter", "Machine Learning"]
+        self.current_project = "AURUM"
+        self.goal = "Software Engineering Internship"
+
+    def motto(self):
+        return "Learn. Build. Improve."
+```
+
+## `> tech_stack`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,dart,html,css,spring,flutter,git,github,figma&theme=dark" />
+</p>
+
+<br>
+
+## `> tools`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=idea,vscode,androidstudio,git,github,figma,notion&theme=dark" />
+  <img src="https://cdn.simpleicons.org/swagger/85EA2D" width="48" height="48" alt="Swagger UI" />
+</p>
