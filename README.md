@@ -50,3 +50,11 @@ class InuthieTharinma:
   <img src="https://skillicons.dev/icons?i=idea,vscode,androidstudio,git,github,figma,notion&theme=dark" />
   <img src="https://cdn.simpleicons.org/swagger/85EA2D" width="48" height="48" alt="Swagger UI" />
 </p>
+
+## `> github_stats`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Inuthi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=E6EDF3&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Inuthi&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E6EDF3" />
+</p>
+
