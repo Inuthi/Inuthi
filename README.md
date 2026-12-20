@@ -1,4 +1,4 @@
-# Hi, I'm Inuthi Tharinma 👋
+# Hi, I'm Inuthie Tharinma 👋
 
 🎓 Software Engineering Undergraduate at IIT  
 🏛️ University of Westminster, UK  
