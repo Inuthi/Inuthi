@@ -1,0 +1,69 @@
+name: Lavender Snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 22 * * *"
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Draw contribution animation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 <<'PY'
+          import json, subprocess
+          query = """query($login:String!){
+           user(login:$login){contributionsCollection{contributionCalendar{
+           weeks{contributionDays{weekday contributionLevel}}}}}}"""
+          import os
+          data=json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+query,'-f','login='+os.environ['GITHUB_REPOSITORY_OWNER']]))
+          weeks=data['data']['user']['contributionsCollection']['contributionCalendar']['weeks'][-53:]
+          levels=['NONE','FIRST_QUARTILE','SECOND_QUARTILE','THIRD_QUARTILE','FOURTH_QUARTILE']
+          cells={(i,d['weekday']):levels.index(d['contributionLevel']) for i,w in enumerate(weeks) for d in w['contributionDays']}
+          green=['#161b22','#0e4429','#006d32','#26a641','#39d353']
+          purple=['#eed5ff','#d6a2ff','#b675fa','#9652dc']
+          n=len(weeks)
+          route=[(x,3) for x in range(-5,0)]
+          y=3
+          for x in range(n):
+              route.append((x,y))
+              rows=[r for r in range(7) if cells.get((x,r),0)]
+              if rows:
+                  lo,hi=min(rows),max(rows)
+                  if abs(y-hi)<abs(y-lo):lo,hi=hi,lo
+                  for target in (lo,hi):
+                      while target!=y:
+                          y+=1 if target>y else -1
+                          route.append((x,y))
+          route.extend((x,y) for x in range(n,n+6))
+          first={}
+          for i,p in enumerate(route):first.setdefault(p,i)
+          path=route+route[::-1]
+          N=len(path)
+          duration=45
+          svg=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {18*n} 126" width="{18*n}" height="126" overflow="hidden"><title>Contribution snake</title><rect width="100%" height="100%" fill="#0d1117"/>']
+          for (x,y),v in cells.items():
+              svg.append(f'<rect x="{18*x+2}" y="{18*y+2}" width="14" height="14" rx="3" fill="{green[v]}">')
+              if v:
+                  t=first[x,y]/N
+                  svg.append(f'<animate attributeName="fill" values="{green[v]};{green[0]};{green[v]};{green[v]}" keyTimes="0;{t:.7f};{1-t:.7f};1" calcMode="discrete" dur="{duration}s" repeatCount="indefinite"/>')
+              svg.append('</rect>')
+          for k in reversed(range(4)):
+              coords=';'.join(f'{18*x+9} {18*y+9}' for x,y in (path[-k:]+path[:-k]))
+              a=8.5-k*.85
+              svg.append(f'<rect x="{-a}" y="{-a}" width="{2*a}" height="{2*a}" rx="4" fill="{purple[k]}" transform="translate(-100 0)"><animateTransform attributeName="transform" type="translate" values="{coords}" calcMode="discrete" dur="{duration}s" repeatCount="indefinite"/></rect>')
+          svg.append('</svg>')
+          open('lavender-snake.svg','w').write(''.join(svg))
+          PY
+      - name: Publish animation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lavender-snake.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: refresh lavender snake"
+          git push
